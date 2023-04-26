@@ -1,4 +1,4 @@
-# Services actuellement supportés par scolengo-api
+Ci-dessous les services actuellement supportés par scolengo-api.
 
 ## 🧑‍🎓 Profil utilisateur
 - [x] Consulter le profil de l'utilisateur actuellement connecté
@@ -42,4 +42,3 @@
 
 ## 💰 Porte-monnaie
 *Aucun support*
-
