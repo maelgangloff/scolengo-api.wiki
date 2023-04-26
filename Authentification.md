@@ -1,5 +1,3 @@
-# Mécanisme d'authentification
-
 ## Présentation
 
 Le processus d'authentification est le même que celui implémenté dans l'application mobile. Ce processus est réalisé par le mécansime OpenID Connect (basé sur OAuth 2.0). À l'issu de cette authentification, l'utilisateur récupère deux jetons : un _Access Token_ et un _Refresh Token_ (cf. mécanisme OAuth 2.0).
