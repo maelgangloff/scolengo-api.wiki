@@ -40,7 +40,7 @@ Si l'authentification a réussi, [scolengo-token](https://github.com/maelganglof
 }
 ```
 
-Le `tokenSet` est l'objet contenant les jetons _Access Token_ et _Refresh Token_. Il renseigne aussi sur la date d'expiration de l'_Access Token_. Celui-ci devra être renouvelé en utilisant le _Refresh Token_.
+L'objet `tokenSet` contient les jetons _Access Token_ et _Refresh Token_. Il renseigne aussi sur la date d'expiration de l'_Access Token_. Celui-ci devra être renouvelé en utilisant le _Refresh Token_.
 
 Pour que l'API sache pour quel ENT la requête est destinée, il est nécessaire de préciser l'en-tête HTTP `X-Skolengo-Ems-Code`. C'est la raison pour laquelle l'objet `school` est aussi présent dans cet objet JSON. Pour certaines requêtes, l'identifiant de l'établissement doit aussi être présent dans l'en-tête HTTP `X-Skolengo-School-Id`.
 
