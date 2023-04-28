@@ -21,19 +21,16 @@ Si l'authentification a réussi, [scolengo-token](https://github.com/maelganglof
   },
   "school": {
     "id": "SKO-E-<school_id>",
-    "type": "school",
-    "attributes": {
-      "name": "<school_name>",
-      "addressLine1": "<school_address>",
-      "addressLine2": null,
-      "addressLine3": null,
-      "zipCode": "<school_zip_code>",
-      "city": "<school_city>",
-      "country": "France",
-      "homePageUrl": "<cas_login_url>",
-      "emsCode": "<school_ems_code>",
-      "emsOIDCWellKnownUrl": "<school_ems_oidc_well_known_url>"
-    }
+    "name": "<school_name>",
+    "addressLine1": "<school_address>",
+    "addressLine2": null,
+    "addressLine3": null,
+    "zipCode": "<school_zip_code>",
+    "city": "<school_city>",
+    "country": "France",
+    "homePageUrl": "<cas_login_url>",
+    "emsCode": "<school_ems_code>",
+    "emsOIDCWellKnownUrl": "<school_ems_oidc_well_known_url>"
   }
 }
 ```
