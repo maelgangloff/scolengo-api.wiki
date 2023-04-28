@@ -24,4 +24,4 @@ x-krakend-completed: false
 
 Chaque ENT possède sa propre API.  
 Par exemple, _Mon Bureau Numérique_ possède une API sur le serveur `api.monbureaunumerique.fr`.  
-En effectuant manuellement des requêtes sur ce serveur, on peut observer que les réponses sont identiques à celles obtenues en effectuant ces requêtes sur `api.skolengo.com`. Cependant, la présence de l'en-tête `X-Skolengo-Ems-Code` n'est cette fois-ci plus requise.
+En effectuant manuellement des requêtes sur ce serveur, on peut observer que certaines réponses sont identiques à celles obtenues en effectuant ces requêtes sur `api.skolengo.com`. Cependant, la présence de l'en-tête `X-Skolengo-Ems-Code` n'est cette fois-ci plus requise.
