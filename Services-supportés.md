@@ -35,7 +35,7 @@ Ci-dessous les services actuellement supportés par scolengo-api.
 - [x] Consulter la liste des motifs d'absence
 - [x] Consulter les absences, retards, départs et dispenses
 - [x] Consulter les détails des absences, retards, départs et dispenses
-- [ ] Changer le motif et ajouter un commentaire dans un dossier d'absence (PARENT)
+- [x] Changer le motif et ajouter un commentaire dans un dossier d'absence
 
 ## 💸 Finances
 *Aucun support*
