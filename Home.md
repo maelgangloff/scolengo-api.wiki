@@ -27,16 +27,16 @@ Pour participer et se tenir informé, **rejoins le serveur Discord: https://disc
 | ENT27                        | cg27     | https://sso.ent27.fr/oidc/.well-known                      | ✅ |
 | ENT Creuse                   | cg23     | https://sso.entcreuse.fr/oidc/.well-known                  | ✅ |
 | ENT Auvergne-Rhône-Alpes     | rra      | https://sso.ent.auvergnerhonealpes.fr/oidc/.well-known     | ✅ |
-| Agora 06                     | cg06     | https://sso.agora06.fr/oidc/.well-known                    | 🟨 |
+| Agora 06                     | cg06     | https://sso.agora06.fr/oidc/.well-known                    | |
 | CyberCollèges 42             | cg42     | https://sso.cybercolleges42.fr/oidc/.well-known            | ✅ |
 | eCollège 31 Haute-Garonne    | cg31     | https://sso.ecollege.haute-garonne.fr/oidc/.well-known     | ✅ |
 | Mon collège en Val d'Oise    | cg95     | https://sso.moncollege.valdoise.fr/oidc/.well-known        | ✅ |
-| Webcollège Seine-Saint-Denis | cg93     | https://sso.webcollege.seinesaintdenis.fr/oidc/.well-known | 🟨 |
+| Webcollège Seine-Saint-Denis | cg93     | https://sso.webcollege.seinesaintdenis.fr/oidc/.well-known | |
 | Eclat-BFC                    | bfc      | https://sso.eclat-bfc.fr/oidc/.well-known                  | ✅
-| @ucollège84                  | cg84     | https://sso.aucollege84.vaucluse.fr/oidc/.well-known       | 🟨 |
+| @ucollège84                  | cg84     | https://sso.aucollege84.vaucluse.fr/oidc/.well-known       | |
 | ENT Val de Marne             | cg94     | https://sso.entvaldemarne.skolengo.com/oidc/.well-known    | ✅ |
-| Skolengo-Écoles primaires    | metab1d  | https://sso.skolengo.com/oidc/.well-known                  | 🟨 |
-| Skolengo-Collèges et Lycées  | mpdl     | https://sso.pdl.kosmoseducation.com/oidc/.well-known       | 🟨 |
+| Skolengo-Écoles primaires    | metab1d  | https://sso.skolengo.com/oidc/.well-known                  | |
+| Skolengo-Collèges et Lycées  | mpdl     | https://sso.pdl.kosmoseducation.com/oidc/.well-known       | |
 | AEFE                         | metab    | https://sso1.skolengo.com/oidc/.well-known                 | ✅ |
-| AEFE Amérique - Pacifique    | metabam  | https://sso2.skolengo.com/oidc/.well-known                 | 🟨 |
-| Schulportal Ostbelgien       | cgb      | https://sso.schulen.be/oidc/.well-known                    | 🟨 |
+| AEFE Amérique - Pacifique    | metabam  | https://sso2.skolengo.com/oidc/.well-known                 | |
+| Schulportal Ostbelgien       | cgb      | https://sso.schulen.be/oidc/.well-known                    | |
