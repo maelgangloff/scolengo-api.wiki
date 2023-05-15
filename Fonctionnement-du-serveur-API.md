@@ -5,7 +5,7 @@ Cette hypothèse est corroborée par la présence obligatoire de l'en-tête `X-S
 
 Exemple d'en-tête obligatire présente dans les requêtes :
 ```
-X-Skolengo-Date-Ems-Code: gdest
+X-Skolengo-Ems-Code: gdest
 ```
 
 Exemple d'en-têtes présentes dans les réponses :
