@@ -4,7 +4,7 @@
 
 Bienvenue sur le wiki de la librairie Node.js [scolengo-api](https://www.npmjs.com/package/scolengo-api) !
 
-## :memo: Présentation
+## Présentation
 Ce module est le support non officiel de l'API Skolengo. Il s'agit de l'API utilisée par la nouvelle application mobile éponyme. Ce module permet de s'interfacer avec cette API et de récupérer des données de l'ENT de manière automatique. De plus, certaines fonctions implémentées permettent de prétraiter les données (conversion de l'emploi du temps au format iCalendar par exemple).
 
 Ce module est destiné à devenir le successeur de [kdecole-api](https://github.com/maelgangloff/kdecole-api) dans l'éventualité où l'accès à l'ancienne API serait définitivement clos.
@@ -12,7 +12,7 @@ Pour utiliser cette librairie, il est nécessaire de s'authentifier auprès des 
 
 Pour participer et se tenir informé, **rejoins le serveur Discord: https://discord.gg/9u69mxsFT6**
 
-## :rotating_light: Remarques importantes
+## Remarques importantes
 - Il est clairement mentionné que cette librairie est n'est pas officielle.
 - Ce module n'est pas une contrefaçon car il n'existe pas de module similaire édité officiellement.
 - Les utilisateurs ne peuvent accéder qu'à leurs propres données. Ils sont soumis au même processus d'authentification que celui implémenté dans l'application.
@@ -22,7 +22,7 @@ Pour participer et se tenir informé, **rejoins le serveur Discord: https://disc
 - Tout utilisateur de cette librairie a *a priori* lu l'entièreté du code de ce projet avant toute utilisation.
 - Eu égard l'ensemble de ces remarques, les contributeurs et *a fortiori* l'auteur du projet ne peuvent être tenus comme responsables de tout dommage potentiel.
 
-## :information_source: Liste des ENT utilisant Skolengo
+## Liste des ENT utilisant Skolengo
 | Nom usuel de l'ENT           | Code ENT | URL OpenID Connect Discovery                               | Déployé |
 |------------------------------|----------|------------------------------------------------------------|---------|
 | Mon Bureau Numérique         | gdest    | https://sso.monbureaunumerique.fr/oidc/.well-known         | ✅ |
