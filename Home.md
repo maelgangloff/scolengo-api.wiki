@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/maelgangloff/scolengo-api/assets/51171251/7fea1140-4a89-4f8d-9377-56ea592b15c2" width="640" height="320" />
+  <img src="https://github.com/maelgangloff/scolengo-api/assets/51171251/6ef88d33-2389-477b-96c9-aa9b99c5cb11" width="640" height="320" />
 </p>
 
 Bienvenue sur le wiki de la librairie Node.js [scolengo-api](https://www.npmjs.com/package/scolengo-api) !
