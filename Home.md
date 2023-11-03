@@ -43,4 +43,4 @@ Pour participer et se tenir informé, **rejoins le serveur Discord: https://disc
 | Skolengo-Collèges et Lycées  | mpdl     | https://sso.pdl.kosmoseducation.com/oidc/.well-known       | ✅ |
 | AEFE                         | metab    | https://sso1.skolengo.com/oidc/.well-known                 | ✅ |
 | AEFE Amérique - Pacifique    | metabam  | https://sso2.skolengo.com/oidc/.well-known                 | |
-| Schulportal Ostbelgien       | cgb      | https://sso.schulen.be/oidc/.well-known                    | |
+| Schulportal Ostbelgien       | cgb      | https://sso.schulen.be/oidc/.well-known                    | ✅ |
