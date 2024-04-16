@@ -63,7 +63,7 @@ const sko = await Skolengo.fromConfigObject(config, { onTokenRefresh: (tokenSet)
 }});
 ```
 
-Dans cet exemple, l'objet de _tokenSet_ est enregistré dans le fichié `tokenSet.json`. Une fois l'_Access Token_ rafraichi, la fonction spécifiée a `onTokenRefresh` est appelée, ici, elle réécrit le fichier `tokenSet.json` avec le nouvel _Access Token_, le permettant d'être réutilisé au redémarrage de l'application.
+Dans cet exemple, l'objet de _tokenSet_ est enregistré dans le fichier `tokenSet.json`. Une fois l'_Access Token_ rafraichi, la fonction spécifiée a `onTokenRefresh` est appelée, ici, elle réécrit le fichier `tokenSet.json` avec le nouvel _Access Token_, le permettant d'être réutilisé au redémarrage de l'application.
 
 Cet exemple fonctionnera pour la majorité des applications, mais pour d'autre, il sera préférable d'enregistrer les _tokenSet_ par d'autres moyens, par exemple une base de données SQL.
 
